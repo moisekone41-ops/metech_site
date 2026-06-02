@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+
+{% block title %}Contact | ME-TECH SARL{% endblock %}
+{% block meta_description %}Contactez ME-TECH SARL pour une intervention, une maintenance, un rebuild ou un support technique sur équipements miniers et industriels.{% endblock %}
+
+{% block content %}
+<section class="py-5 bg-light border-bottom">
+    <div class="container">
+        <p class="text-uppercase fw-semibold text-warning mb-2">Contact</p>
+        <h1 class="display-6 fw-bold">Contactez ME-TECH SARL</h1>
+        <p class="lead text-muted">
+            Décrivez votre besoin d’intervention, de maintenance ou de rebuild.
+            Notre équipe vous recontactera pour cadrer la demande.
+        </p>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-5">
+                <div class="border rounded p-4 h-100 bg-light">
+                    <h2 class="h4 fw-bold">Coordonnées</h2>
+
+                    <p class="mb-2">
+                        <strong>Localisation</strong><br>
+                        Sirakoro Meguetana, Kati, Mali
+                    </p>
+
+                    <p class="mb-2">
+                        <strong>Email</strong><br>
+                        <a href="mailto:sagara@me-tech-sarl.com">sagara@me-tech-sarl.com</a>
+                    </p>
+
+                    <p class="mb-0">
+                        <strong>Téléphone</strong><br>
+                        <a href="tel:+22373524957">+223 73 52 49 57</a><br>
+                        <a href="tel:+22365510690">+223 65 51 06 90</a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <h2 class="h4 fw-bold">Envoyer une demande</h2>
+
+                {% if success %}
+                    <div class="alert alert-success mt-3">
+                        Votre message a bien été envoyé.
+                    </div>
+                {% endif %}
+
+                <form method="post" class="mt-3">
+                    {% csrf_token %}
+
+                    <div class="mb-3">
+                        {{ form.name.label_tag }}
+                        {{ form.name }}
+                        <div class="text-danger small">{{ form.name.errors }}</div>
+                    </div>
+
+                    <div class="mb-3">
+                        {{ form.email.label_tag }}
+                        {{ form.email }}
+                        <div class="text-danger small">{{ form.email.errors }}</div>
+                    </div>
+
+                    <div class="mb-3">
+                        {{ form.message.label_tag }}
+                        {{ form.message }}
+                        <div class="text-danger small">{{ form.message.errors }}</div>
+                    </div>
+
+                    <button type="submit" class="btn btn-warning fw-semibold">
+                        Envoyer
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

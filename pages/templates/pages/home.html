@@ -1,0 +1,228 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Accueil | ME-TECH SARL{% endblock %}
+{% block meta_description %}ME-TECH SARL propose des solutions de maintenance et rebuild pour équipements miniers et industriels au Mali.{% endblock %}
+
+{% block content %}
+<section class="py-5 bg-light border-bottom">
+    <div class="container py-4">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-7">
+                <p class="text-uppercase fw-semibold text-warning mb-2">
+                    Maintenance & rebuild d’équipements lourds
+                </p>
+
+                <h1 class="display-5 fw-bold">
+                    Maintenance et rebuild pour équipements miniers et industriels
+                </h1>
+
+                <p class="lead text-muted">
+                    ME-TECH SARL accompagne les sites miniers et industriels avec des solutions
+                    fiables pour réduire les arrêts machines, prolonger la durée de vie des équipements
+                    et restaurer les performances en conditions sévères.
+                </p>
+
+                <div class="d-flex flex-wrap gap-2">
+                    <a href="{% url 'services' %}" class="btn btn-warning fw-semibold">
+                        Découvrir nos services
+                    </a>
+                    <a href="{% url 'contact' %}" class="btn btn-outline-dark">
+                        Demander une intervention
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <img
+                    src="{% static 'pages/img/hero-metech.jpeg' %}"
+                    alt="Maintenance d'équipement minier lourd"
+                    class="img-fluid rounded border"
+                >
+            </div>
+        </div>
+    </div>
+</section>
+<section class="py-5">
+    <div class="container">
+        <div class="mb-4">
+            <p class="text-uppercase fw-semibold text-warning mb-2">Expertises</p>
+            <h2 class="fw-bold">Nos domaines d’intervention</h2>
+            <p class="text-muted">
+                Des compétences complémentaires pour maintenir les équipements critiques en opération.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+                <div class="border rounded p-4 h-100">
+                    <h3 class="h5 fw-bold">Équipements miniers lourds</h3>
+                    <p class="text-muted mb-0">
+                        Rebuild, overhaul et maintenance d’équipements lourds miniers.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="border rounded p-4 h-100">
+                    <h3 class="h5 fw-bold">Moteurs diesel & systèmes hydrauliques</h3>
+                    <p class="text-muted mb-0">
+                        Moteurs diesel, presses, pompes, cylindres et circuits hydrauliques.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="border rounded p-4 h-100">
+                    <h3 class="h5 fw-bold">Systèmes électriques & automatisation</h3>
+                    <p class="text-muted mb-0">
+                        Armoires de contrôle, automatisation, rewinding et tests électriques.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="border rounded p-4 h-100">
+                    <h3 class="h5 fw-bold">Machines tournantes</h3>
+                    <p class="text-muted mb-0">
+                        Stators, rotors, générateurs, alignement laser et analyse vibratoire.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="py-5 bg-light border-top border-bottom">
+    <div class="container">
+        <div class="mb-4">
+            <p class="text-uppercase fw-semibold text-warning mb-2">Fiabilité opérationnelle</p>
+            <h2 class="fw-bold">Pourquoi choisir ME-TECH SARL ?</h2>
+            <p class="text-muted">
+                Nous comprenons les contraintes des environnements miniers :
+                disponibilité machine, sécurité, délais courts et maîtrise des coûts.
+            </p>
+        </div>
+
+        <div class="row g-3">
+            <div class="col-md-6 col-lg-3">
+                <div class="border rounded p-4 h-100 bg-white">
+                    <h3 class="h5 fw-bold">Réduction des arrêts</h3>
+                    <p class="text-muted mb-0">
+                        Des interventions pensées pour limiter les temps d’immobilisation.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="border rounded p-4 h-100 bg-white">
+                    <h3 class="h5 fw-bold">Équipes expérimentées</h3>
+                    <p class="text-muted mb-0">
+                        Des techniciens capables d’intervenir en atelier ou directement sur site.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="border rounded p-4 h-100 bg-white">
+                    <h3 class="h5 fw-bold">Solutions rentables</h3>
+                    <p class="text-muted mb-0">
+                        Une approche orientée coût, durée de vie et performance des équipements.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="border rounded p-4 h-100 bg-white">
+                    <h3 class="h5 fw-bold">Sécurité & qualité</h3>
+                    <p class="text-muted mb-0">
+                        Des interventions structurées avec un engagement fort sur la qualité d’exécution.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="py-5">
+    <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
+            <div>
+                <p class="text-uppercase fw-semibold text-warning mb-2">Réalisations</p>
+                <h2 class="fw-bold">Réalisations phares</h2>
+                <p class="text-muted mb-0">
+                    Quelques exemples d’interventions sur équipements lourds, moteurs et systèmes industriels.
+                </p>
+            </div>
+
+            <a href="{% url 'projects' %}" class="btn btn-outline-dark">
+                Voir toutes les réalisations
+            </a>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+                <div class="border rounded p-4 h-100">
+                    <p class="text-uppercase small text-muted mb-2">Équipements lourds</p>
+                    <h3 class="h5 fw-bold">Bulldozer 836H Rebuild</h3>
+                    <p class="text-muted mb-0">
+                        Démontage complet et rebuild des systèmes powertrain, hydrauliques et structurels.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="border rounded p-4 h-100">
+                    <p class="text-uppercase small text-muted mb-2">Moteurs diesel</p>
+                    <h3 class="h5 fw-bold">Caterpillar 3176 Overhaul</h3>
+                    <p class="text-muted mb-0">
+                        Réfection moteur avec intervention sur culasse, pistons, liners et système fuel.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="border rounded p-4 h-100">
+                    <p class="text-uppercase small text-muted mb-2">Électricité industrielle</p>
+                    <h3 class="h5 fw-bold">Armoire de contrôle automatisée</h3>
+                    <p class="text-muted mb-0">
+                        Conception et assemblage avec intégration PLC, protections et logique machine.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="border rounded p-4 h-100">
+                    <p class="text-uppercase small text-muted mb-2">Machines tournantes</p>
+                    <h3 class="h5 fw-bold">Rebuild stator & rotor</h3>
+                    <p class="text-muted mb-0">
+                        Reconditionnement, rewinding, isolation et remise en performance.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="py-5 bg-dark text-white">
+    <div class="container">
+        <div class="row g-4 align-items-center">
+            <div class="col-lg-7">
+                <p class="text-uppercase fw-semibold text-warning mb-2">Contact rapide</p>
+                <h2 class="fw-bold">Besoin d’une intervention ou d’un rebuild ?</h2>
+                <p class="text-white-50 mb-0">
+                    Décrivez votre équipement, votre problème et votre niveau d’urgence.
+                    Notre équipe vous recontacte pour cadrer la demande.
+                </p>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="d-flex flex-column flex-sm-row gap-2 justify-content-lg-end">
+                    <a href="{% url 'contact' %}" class="btn btn-warning fw-semibold">
+                        Envoyer une demande
+                    </a>
+                    <a href="tel:+22373524957" class="btn btn-outline-light">
+                        Appeler ME-TECH
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

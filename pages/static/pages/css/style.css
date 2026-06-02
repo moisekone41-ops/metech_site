@@ -1,0 +1,28 @@
+
+body {
+    color: #1f2937;
+}
+
+.navbar-brand {
+    letter-spacing: 0;
+}
+
+footer {
+    background-color: #f8f9fa;
+}
+
+.btn-warning {
+    color: #111827;
+    background-color: #f5a400;
+    border-color: #f5a400;
+}
+
+.btn-warning:hover {
+    color: #111827;
+    background-color: #d99000;
+    border-color: #d99000;
+}
+
+.text-warning {
+    color: #f5a400 !important;
+}
