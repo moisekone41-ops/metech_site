@@ -1,93 +1,105 @@
 {% extends "base.html" %}
 
 {% block title %}À propos | ME-TECH SARL{% endblock %}
-{% block meta_description %}ME-TECH SARL est une entreprise spécialisée en maintenance, rebuild et support technique pour les secteurs miniers et industriels.{% endblock %}
+{% block meta_description %}ME-TECH SARL est une entreprise spécialisée en maintenance, rebuild et support technique pour les secteurs miniers et industriels au Mali.{% endblock %}
+{% block body_class %}page-inner{% endblock %}
 
 {% block content %}
-<section class="py-5 bg-light border-bottom">
-    <div class="container">
-        <p class="text-uppercase fw-semibold text-warning mb-2">À propos</p>
-        <h1 class="display-6 fw-bold">Un partenaire technique pour les environnements exigeants</h1>
-        <p class="lead text-muted">
-            ME-TECH SARL accompagne les acteurs miniers et industriels avec des solutions de maintenance,
-            rebuild et support technique orientées fiabilité, sécurité et performance.
-        </p>
-    </div>
-</section>
+<div class="container page-inner-layout">
+    <div class="row">
+        <div class="col-12">
 
-<section class="py-5">
-    <div class="container">
-        <div class="row g-4">
-            <div class="col-lg-6">
-                <h2 class="fw-bold">Qui sommes-nous ?</h2>
-                <p class="text-muted">
-                    Basée au Mali, ME-TECH SARL est spécialisée dans la maintenance, le rebuild
-                    et le support technique pour équipements miniers lourds et installations industrielles.
+            <header class="page-header">
+                <h1 class="mb-3">Un partenaire technique pour les environnements exigeants</h1>
+                <p class="page-lead">
+                    ME-TECH SARL accompagne les acteurs miniers et industriels avec des solutions
+                    de maintenance, rebuild et support technique orientées fiabilité, sécurité et performance.
                 </p>
-                <p class="text-muted">
-                    Nos équipes interviennent en atelier et sur site pour prolonger la durée de vie
-                    des équipements, réduire les temps d’arrêt et restaurer les performances opérationnelles.
-                </p>
-            </div>
+            </header>
 
-            <div class="col-lg-6">
-                <div class="border rounded p-4 bg-light h-100">
-                    <h2 class="h4 fw-bold">Notre mission</h2>
-                    <p class="text-muted mb-0">
-                        Fournir des solutions techniques fiables et rentables, adaptées aux contraintes
-                        des opérations minières et industrielles, avec un engagement fort sur la qualité
-                        d’exécution et la sécurité.
-                    </p>
+            <section class="inner-section">
+                <div class="row g-4 align-items-stretch">
+                    <div class="col-lg-6">
+                        <h2 class="h4 fw-bold mb-3">Qui sommes-nous ?</h2>
+                        <p class="text-muted">
+                            Basée au Mali, ME-TECH SARL est spécialisée dans la maintenance, le rebuild
+                            et le support technique pour équipements miniers lourds et installations industrielles.
+                        </p>
+                        <p class="text-muted mb-0">
+                            Nos équipes interviennent en atelier et sur site pour prolonger la durée de vie
+                            des équipements, réduire les temps d'arrêt et restaurer les performances opérationnelles.
+                        </p>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="mission-card">
+                            <h2>Notre mission</h2>
+                            <p>
+                                Fournir des solutions techniques fiables et rentables, adaptées aux contraintes
+                                des opérations minières et industrielles, avec un engagement fort sur la qualité
+                                d'exécution et la sécurité.
+                            </p>
+                        </div>
+                    </div>
                 </div>
-            </div>
+            </section>
+
+            <section class="inner-section inner-section-surface">
+                <div class="section-header text-center mx-auto mb-4">
+                    <span class="eyebrow">Engagements</span>
+                    <h2 class="mt-2 mb-2">Valeurs &amp; sécurité</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-6 col-lg-3">
+                        <article class="value-card">
+                            <span class="value-card-icon" aria-hidden="true"><i class="bi bi-shield-fill-check"></i></span>
+                            <h3>Sécurité</h3>
+                            <p class="text-muted small mb-0">Priorité aux interventions structurées et maîtrisées.</p>
+                        </article>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <article class="value-card">
+                            <span class="value-card-icon" aria-hidden="true"><i class="bi bi-award-fill"></i></span>
+                            <h3>Qualité</h3>
+                            <p class="text-muted small mb-0">Exécution rigoureuse et contrôles techniques.</p>
+                        </article>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <article class="value-card">
+                            <span class="value-card-icon" aria-hidden="true"><i class="bi bi-lightning-fill"></i></span>
+                            <h3>Réactivité</h3>
+                            <p class="text-muted small mb-0">Interventions orientées réduction des arrêts.</p>
+                        </article>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <article class="value-card">
+                            <span class="value-card-icon" aria-hidden="true"><i class="bi bi-patch-check-fill"></i></span>
+                            <h3>Fiabilité</h3>
+                            <p class="text-muted small mb-0">Solutions durables pour conditions sévères.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="home-cta py-5 px-3 px-md-4 rounded">
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-8">
+                        <span class="eyebrow">Travaillons ensemble</span>
+                        <h2 class="mt-2 mb-3">Un projet de maintenance ou rebuild ?</h2>
+                        <p class="mb-0 opacity-75">
+                            Contactez ME-TECH pour cadrer votre besoin sur site minier ou en atelier.
+                        </p>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="d-flex justify-content-lg-end">
+                            <a href="{% url 'contact' %}" class="btn btn-warning fw-semibold">
+                                Nous contacter
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
         </div>
     </div>
-</section>
-
-<section class="py-5 bg-light border-top">
-    <div class="container">
-        <div class="mb-4">
-            <p class="text-uppercase fw-semibold text-warning mb-2">Engagements</p>
-            <h2 class="fw-bold">Valeurs & sécurité</h2>
-        </div>
-
-        <div class="row g-4">
-            <div class="col-md-3">
-                <div class="border rounded p-4 h-100 bg-white">
-                    <h3 class="h5 fw-bold">Sécurité</h3>
-                    <p class="text-muted mb-0">
-                        Priorité aux interventions structurées et maîtrisées.
-                    </p>
-                </div>
-            </div>
-
-            <div class="col-md-3">
-                <div class="border rounded p-4 h-100 bg-white">
-                    <h3 class="h5 fw-bold">Qualité</h3>
-                    <p class="text-muted mb-0">
-                        Exécution rigoureuse et contrôles techniques.
-                    </p>
-                </div>
-            </div>
-
-            <div class="col-md-3">
-                <div class="border rounded p-4 h-100 bg-white">
-                    <h3 class="h5 fw-bold">Réactivité</h3>
-                    <p class="text-muted mb-0">
-                        Interventions orientées réduction des arrêts.
-                    </p>
-                </div>
-            </div>
-
-            <div class="col-md-3">
-                <div class="border rounded p-4 h-100 bg-white">
-                    <h3 class="h5 fw-bold">Fiabilité</h3>
-                    <p class="text-muted mb-0">
-                        Solutions durables pour conditions sévères.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
+</div>
 {% endblock %}

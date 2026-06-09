@@ -1,0 +1,32 @@
+# Fichier WSGI pour PythonAnywhere
+# Web → votre site → WSGI configuration file (remplacer tout le contenu)
+#
+# À personnaliser :
+#   VOTRE_USER      → votre identifiant PythonAnywhere (ex. moisekone)
+#   DJANGO_SECRET_KEY → python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
+
+import os
+import sys
+
+PROJECT_HOME = "/home/VOTRE_USER/site_entreprise"
+if PROJECT_HOME not in sys.path:
+    sys.path.insert(0, PROJECT_HOME)
+
+os.environ["DJANGO_SETTINGS_MODULE"] = "config.settings"
+os.environ["PYTHONANYWHERE"] = "true"
+os.environ["DJANGO_DEBUG"] = "False"
+os.environ["DJANGO_SECRET_KEY"] = "REMPLACEZ-PAR-UNE-CLE-LONGUE-ET-ALEATOIRE"
+os.environ["DJANGO_ALLOWED_HOSTS"] = (
+    "VOTRE_USER.pythonanywhere.com,"
+    "me-tech-sarl.com,"
+    "www.me-tech-sarl.com"
+)
+os.environ["DJANGO_CSRF_TRUSTED_ORIGINS"] = (
+    "https://VOTRE_USER.pythonanywhere.com,"
+    "https://me-tech-sarl.com,"
+    "https://www.me-tech-sarl.com"
+)
+
+from django.core.wsgi import get_wsgi_application
+
+application = get_wsgi_application()

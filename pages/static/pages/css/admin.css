@@ -1,0 +1,142 @@
+/* ME-TECH — personnalisation Django Admin */
+
+:root {
+    --metech-primary: #0f172a;
+    --metech-secondary: #1e3a5f;
+    --metech-accent: #d4a017;
+    --metech-accent-hover: #b8890f;
+}
+
+/* En-tête */
+#header {
+    background: linear-gradient(135deg, var(--metech-primary) 0%, var(--metech-secondary) 100%);
+    color: #fff;
+}
+
+#branding-metech {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    padding: 0.35rem 0;
+}
+
+#branding-metech .branding-title {
+    color: #fff;
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+}
+
+#branding-metech .branding-title:hover {
+    color: var(--metech-accent);
+}
+
+#branding-metech .branding-subtitle {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+#user-tools a,
+#user-tools {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+#user-tools a:hover {
+    color: var(--metech-accent);
+}
+
+.admin-site-link {
+    color: rgba(255, 255, 255, 0.85) !important;
+    font-weight: 500;
+}
+
+.admin-site-link:hover {
+    color: var(--metech-accent) !important;
+}
+
+/* Modules accueil */
+.module h2,
+.module caption,
+.inline-group h2 {
+    background: var(--metech-primary);
+}
+
+div.breadcrumbs {
+    background: var(--metech-secondary);
+}
+
+div.breadcrumbs a {
+    color: var(--metech-accent);
+}
+
+div.breadcrumbs a:hover {
+    color: #fff;
+}
+
+/* Boutons principaux */
+.button,
+input[type="submit"],
+input[type="button"],
+.submit-row input,
+a.button {
+    background: var(--metech-accent) !important;
+    border-color: var(--metech-accent) !important;
+    color: #111827 !important;
+}
+
+.button:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover,
+.submit-row input:hover,
+a.button:hover {
+    background: var(--metech-accent-hover) !important;
+    border-color: var(--metech-accent-hover) !important;
+}
+
+.button.default,
+input[type="submit"].default,
+.submit-row input.default {
+    background: var(--metech-accent) !important;
+}
+
+/* Liens d'action */
+#content-related .module h2 {
+    background: var(--metech-primary);
+}
+
+.object-tools a.addlink {
+    background-color: var(--metech-accent);
+}
+
+.object-tools a.addlink:hover {
+    background-color: var(--metech-accent-hover);
+}
+
+#changelist-filter h2 {
+    background: var(--metech-primary);
+}
+
+thead th {
+    background: var(--metech-surface, #f4f6f8);
+}
+
+.row1 { background: #fff; }
+.row2 { background: #f8fafc; }
+
+#result_list tr:hover {
+    background: #fef9e7;
+}
+
+/* Sélection / focus */
+select:focus,
+input:focus,
+textarea:focus {
+    border-color: var(--metech-accent);
+}
+
+.theme-toggle svg {
+    fill: rgba(255, 255, 255, 0.85);
+}

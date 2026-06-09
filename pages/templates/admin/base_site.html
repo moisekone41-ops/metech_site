@@ -1,0 +1,22 @@
+{% extends "admin/base.html" %}
+{% load static %}
+
+{% block title %}{% if subtitle %}{{ subtitle }} | {% endif %}{{ title }} | ME-TECH{% endblock %}
+
+{% block branding %}
+<div id="branding-metech">
+    <a href="{% url 'admin:index' %}" class="branding-title">ME-TECH SARL</a>
+    <span class="branding-subtitle">Administration</span>
+</div>
+{% endblock %}
+
+{% block nav-global %}
+<a href="{% url 'home' %}" target="_blank" rel="noopener" class="admin-site-link">
+    Voir le site public
+</a>
+{% endblock %}
+
+{% block extrastyle %}
+{{ block.super }}
+<link rel="stylesheet" href="{% static 'pages/css/admin.css' %}">
+{% endblock %}

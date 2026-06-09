@@ -1,103 +1,144 @@
 {% extends "base.html" %}
+{% load static %}
 
 {% block title %}Réalisations | ME-TECH SARL{% endblock %}
 {% block meta_description %}Découvrez les réalisations ME-TECH SARL en rebuild, overhaul, moteurs diesel, systèmes électriques industriels et machines tournantes.{% endblock %}
+{% block body_class %}page-inner{% endblock %}
 
 {% block content %}
-<section class="py-5 bg-light border-bottom">
-    <div class="container">
-        <p class="text-uppercase fw-semibold text-warning mb-2">Réalisations</p>
-        <h1 class="display-6 fw-bold">Interventions réalisées</h1>
-        <p class="lead text-muted">
-            Des exemples d’opérations menées sur équipements miniers, moteurs diesel,
-            systèmes électriques industriels et machines tournantes.
-        </p>
-    </div>
-</section>
+<div class="container page-inner-layout">
+    <div class="row">
+        <div class="col-12">
 
-<section class="py-5">
-    <div class="container">
-        <div class="row g-4">
-            <div class="col-md-6 col-lg-3">
-                <div class="border rounded p-4 h-100">
-                    <p class="text-uppercase small text-muted mb-2">Bulldozers</p>
-                    <h2 class="h5 fw-bold">Bulldozer 836H Rebuild</h2>
-                    <p class="text-muted mb-0">
-                        Démontage complet et rebuild powertrain, hydraulique et composants structurels.
-                    </p>
-                </div>
-            </div>
+            <header class="page-header">
+                <h1 class="mb-3">Interventions réalisées</h1>
+                <p class="page-lead">
+                    Exemples d'opérations menées sur équipements miniers, moteurs diesel,
+                    systèmes électriques industriels et machines tournantes.
+                </p>
+            </header>
 
-            <div class="col-md-6 col-lg-3">
-                <div class="border rounded p-4 h-100">
-                    <p class="text-uppercase small text-muted mb-2">Bulldozers</p>
-                    <h2 class="h5 fw-bold">D7R / D9R Overhaul</h2>
-                    <p class="text-muted mb-0">
-                        Réfection de systèmes de transmission, blade mechanisms, final drives et structures renforcées.
-                    </p>
+            <section class="inner-section">
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3">
+                        <article class="project-card">
+                            <div class="project-card-img" style="--card-bg: url('{% static 'pages/img/project-bulldozer.jpeg' %}');"></div>
+                            <div class="project-card-body">
+                                <span class="project-card-tag">Bulldozers</span>
+                                <h2 class="h5 fw-bold">Bulldozer 836H Rebuild</h2>
+                                <p class="text-muted small mb-0">
+                                    Rebuild powertrain, hydraulique et composants structurels.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <article class="project-card">
+                            <div class="project-card-img" style="--card-bg: url('{% static 'pages/img/project-bulldozer.jpeg' %}');"></div>
+                            <div class="project-card-body">
+                                <span class="project-card-tag">Bulldozers</span>
+                                <h2 class="h5 fw-bold">D7R / D9R Overhaul</h2>
+                                <p class="text-muted small mb-0">
+                                    Réfection transmission, mécanismes de lame, final drives et structures.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <article class="project-card">
+                            <div class="project-card-img" style="--card-bg: url('{% static 'pages/img/project-moteur.jpeg' %}');"></div>
+                            <div class="project-card-body">
+                                <span class="project-card-tag">Moteurs</span>
+                                <h2 class="h5 fw-bold">Caterpillar 3176 Engine</h2>
+                                <p class="text-muted small mb-0">
+                                    Réfection culasse, pistons, liners, vilebrequin et système d'injection.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <article class="project-card">
+                            <div class="project-card-img" style="--card-bg: url('{% static 'pages/img/hero-metech.jpeg' %}');"></div>
+                            <div class="project-card-body">
+                                <span class="project-card-tag">Hydraulique</span>
+                                <h2 class="h5 fw-bold">Presse hydraulique 300 t</h2>
+                                <p class="text-muted small mb-0">
+                                    Maintenance presse : cylindres, pompes, joints et contrôle pression.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <article class="project-card">
+                            <div class="project-card-img" style="--card-bg: url('{% static 'pages/img/project-electrique.jpeg' %}');"></div>
+                            <div class="project-card-body">
+                                <span class="project-card-tag">Électricité</span>
+                                <h2 class="h5 fw-bold">Armoire de contrôle automatisée</h2>
+                                <p class="text-muted small mb-0">
+                                    Conception et assemblage avec PLC, protections et logique machine.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <article class="project-card">
+                            <div class="project-card-img" style="--card-bg: url('{% static 'pages/img/project-electrique.jpeg' %}');"></div>
+                            <div class="project-card-body">
+                                <span class="project-card-tag">Électricité</span>
+                                <h2 class="h5 fw-bold">Rebobinage industriel</h2>
+                                <p class="text-muted small mb-0">
+                                    Rebobinage moteurs et générateurs avec isolation et tests.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <article class="project-card">
+                            <div class="project-card-img" style="--card-bg: url('{% static 'pages/img/project-tournant.jpeg' %}');"></div>
+                            <div class="project-card-body">
+                                <span class="project-card-tag">Machines tournantes</span>
+                                <h2 class="h5 fw-bold">Exciter, stator &amp; rotor rebuild</h2>
+                                <p class="text-muted small mb-0">
+                                    Reconditionnement, rebobinage, isolation et réassemblage.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <article class="project-card">
+                            <div class="project-card-img" style="--card-bg: url('{% static 'pages/img/project-tournant.jpeg' %}');"></div>
+                            <div class="project-card-body">
+                                <span class="project-card-tag">Condition monitoring</span>
+                                <h2 class="h5 fw-bold">Alignement laser &amp; vibration</h2>
+                                <p class="text-muted small mb-0">
+                                    Alignement de précision et analyse vibratoire industrielle.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
                 </div>
-            </div>
+            </section>
 
-            <div class="col-md-6 col-lg-3">
-                <div class="border rounded p-4 h-100">
-                    <p class="text-uppercase small text-muted mb-2">Moteurs</p>
-                    <h2 class="h5 fw-bold">Caterpillar 3176 Engine</h2>
-                    <p class="text-muted mb-0">
-                        Réfection moteur avec culasse, pistons, liners, vilebrequin et recalibration fuel system.
-                    </p>
+            <section class="home-cta py-5 px-3 px-md-4 rounded">
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-8">
+                        <span class="eyebrow">Votre prochain projet</span>
+                        <h2 class="mt-2 mb-3">Un rebuild ou une maintenance à planifier ?</h2>
+                        <p class="mb-0 opacity-75">
+                            Décrivez votre équipement et votre contexte — nous étudions votre demande.
+                        </p>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="d-flex justify-content-lg-end">
+                            <a href="{% url 'contact' %}" class="btn btn-warning fw-semibold">
+                                Demander une intervention
+                            </a>
+                        </div>
+                    </div>
                 </div>
-            </div>
+            </section>
 
-            <div class="col-md-6 col-lg-3">
-                <div class="border rounded p-4 h-100">
-                    <p class="text-uppercase small text-muted mb-2">Hydraulique</p>
-                    <h2 class="h5 fw-bold">Presse hydraulique 300 tonnes</h2>
-                    <p class="text-muted mb-0">
-                        Maintenance de presse pour track chain reconditioning : cylindres, pompes, joints et contrôle pression.
-                    </p>
-                </div>
-            </div>
-
-            <div class="col-md-6 col-lg-3">
-                <div class="border rounded p-4 h-100">
-                    <p class="text-uppercase small text-muted mb-2">Électricité</p>
-                    <h2 class="h5 fw-bold">Armoire de contrôle automatisée</h2>
-                    <p class="text-muted mb-0">
-                        Conception et assemblage avec PLC, protections et logique d’automatisation machine.
-                    </p>
-                </div>
-            </div>
-
-            <div class="col-md-6 col-lg-3">
-                <div class="border rounded p-4 h-100">
-                    <p class="text-uppercase small text-muted mb-2">Électricité</p>
-                    <h2 class="h5 fw-bold">Rebobinage industriel</h2>
-                    <p class="text-muted mb-0">
-                        Rebobinage moteurs et générateurs avec isolation, configuration des enroulements et tests.
-                    </p>
-                </div>
-            </div>
-
-            <div class="col-md-6 col-lg-3">
-                <div class="border rounded p-4 h-100">
-                    <p class="text-uppercase small text-muted mb-2">Machines tournantes</p>
-                    <h2 class="h5 fw-bold">Exciter, stator & rotor rebuild</h2>
-                    <p class="text-muted mb-0">
-                        Nettoyage, rewinding, isolation, vernissage et réassemblage de composants de générateurs.
-                    </p>
-                </div>
-            </div>
-
-            <div class="col-md-6 col-lg-3">
-                <div class="border rounded p-4 h-100">
-                    <p class="text-uppercase small text-muted mb-2">Condition monitoring</p>
-                    <h2 class="h5 fw-bold">Alignement laser & vibration</h2>
-                    <p class="text-muted mb-0">
-                        Alignement de précision et analyse vibratoire pour réduire stress mécanique et défauts.
-                    </p>
-                </div>
-            </div>
         </div>
     </div>
-</section>
+</div>
 {% endblock %}
