@@ -1,5 +1,7 @@
 from django.shortcuts import render
+
 from pages.templates.forms import ContactForm
+from pages.notifications import send_contact_notification
 from .models import ContactMessage
 
 
@@ -22,11 +24,17 @@ def contact(request):
         form = ContactForm(request.POST)
 
         if form.is_valid():
-            ContactMessage.objects.create(
-                name=form.cleaned_data["name"],
-                email=form.cleaned_data["email"],
-                message=form.cleaned_data["message"],
-            )
+            name = form.cleaned_data["name"]
+            email = form.cleaned_data["email"]
+            message = form.cleaned_data["message"]
+
+            ContactMessage.objects.create(name=name, email=email, message=message)
+
+            try:
+                send_contact_notification(name, email, message)
+            except Exception:
+                pass
+
             success = True
             form = ContactForm()
 
